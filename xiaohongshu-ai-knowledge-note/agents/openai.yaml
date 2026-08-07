@@ -1,0 +1,5 @@
+interface:
+  display_name: "大禹 AI 小红书知识图解"
+  short_description: "生成统一蓝色 V9 风格的五页小红书 AI 知识笔记"
+  brand_color: "#0867F5"
+  default_prompt: "使用 $xiaohongshu-ai-knowledge-note 为这个 AI 概念制作五页小红书知识图解。"
