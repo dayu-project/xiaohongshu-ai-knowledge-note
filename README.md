@@ -12,6 +12,10 @@
 - 复用大禹 AI 蓝色 V9 视觉系统、机器人 IP 和组件规范。
 - 输出五张 PNG、4110×1200 高清总览、发布文案与来源。
 
+## 在线试用
+
+无需配置本地 Codex 环境，可直接在浏览器中[输入 AI 概念在线生成五页小红书知识图解](https://socialistic.ai/zh/skill/xiaohongshu-ai-knowledge-note-0bceaf?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink)（输出五张 1080×1440 PNG、总览图与发布文案）。
+
 ## 安装
 
 将 `xiaohongshu-ai-knowledge-note` 目录复制到个人 Codex Skills 目录：
